@@ -1,15 +1,15 @@
 # Manus Agency Skills
 
-A collection of 72 AI Agent Skills from the [agency-agents](https://github.com/msitarzewski/agency-agents) repository, properly formatted for direct import into Manus.
+A collection of 73 AI Agent Skills from the [agency-agents](https://github.com/msitarzewski/agency-agents) repository, properly formatted for direct import into Manus.
 
 ## About
 
-These skills are extracted from the comprehensive agency-agents repository and restructured to follow the Manus Skill format specification. Each skill is in its own folder with a `SKILL.md` file.
+These skills are extracted from the comprehensive agency-agents repository and restructured to follow the Manus Skill format specification. Each skill is in its own folder with a `SKILL.md` file. This repository also includes a custom ALC sales ICP qualification skill for freight-agent, shipper, and trade-line prospecting workflows.
 
 ## How to Use
 
 1. In Manus, go to **Skills** → **+ Add** → **Import from GitHub**
-2. Paste an individual skill folder URL like: `https://github.com/WebWakaHub/manus-agency-skills/tree/main/engineering-ai-engineer`
+2. Paste an individual skill folder URL like: `https://github.com/WebWakaHub/manus-agency-skills/tree/main/agency-sales-alc-icp-qualification`
 
 ## License
 
